@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>RAPAY — unduh aplikasi QRIS</title>
+<meta name="description" content="Unduh aplikasi RAPAY: buat QRIS dari HP, lihat riwayat, dan tarik saldo.">
+<meta name="theme-color" content="#DF2026">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="top wrap">
+  <a class="logo" href="#atas"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V5h6.2a4 4 0 0 1 0 8H7m6 0l4.5 7"/></svg></span>RAPAY</a>
+  <nav aria-label="Menu">
+    <a href="#fitur">Fitur</a><a href="#cara">Cara pakai</a><a href="#faq">FAQ</a><a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main id="atas">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <h1>Terima bayaran QRIS dari HP kamu</h1>
+      <p>Ketik nominal, tunjukkan QR ke pembeli, lalu saldo bertambah setelah pembayaran terkonfirmasi.</p>
+      <a class="btn-unduh" href="https://www.mediafire.com/file/oues56woqp34xyv/Rapay___daftar_qris_cepat_v1.3.1.APK/file" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg>
+        <span>Unduh APK<small>versi 1.3.1, lewat MediaFire</small></span>
+      </a>
+      <p class="catatan"><a href="#cara">Baru pertama pasang APK? Ikuti langkahnya.</a></p>
+    </div>
+    <div class="hero-view">
+      <div class="phone"><img id="layar" src="assets/beranda.jpg" width="780" height="1600" alt="Tampilan beranda RAPAY: saldo, tombol Buat QRIS, dan riwayat"></div>
+      <div class="tabs" role="group" aria-label="Ganti tampilan aplikasi">
+        <button type="button" data-src="assets/beranda.jpg" data-alt="Tampilan beranda RAPAY: saldo, tombol Buat QRIS, dan riwayat" aria-pressed="true">Beranda</button>
+        <button type="button" data-src="assets/qris.jpg" data-alt="Tampilan Buat QRIS dengan nominal Rp25.000" aria-pressed="false">Buat QRIS</button>
+        <button type="button" data-src="assets/poster.jpg" data-alt="Tampilan pembuat poster testimoni" aria-pressed="false">Poster testi</button>
+      </div>
+      <p class="kecil">Gambar berisi data contoh.</p>
+    </div>
+  </section>
+
+  <section id="fitur" class="fitur">
+    <div class="wrap">
+      <h2>Isi aplikasinya</h2>
+      <div class="struk">
+        <dl>
+          <div><dt>Buat QRIS</dt><dd>Nominal bebas atau tombol cepat, lengkap dengan info jumlah yang kamu terima.</dd></div>
+          <div><dt>Riwayat</dt><dd>Lihat mana yang sudah lunas dan mana yang masih menunggu.</dd></div>
+          <div><dt>Tarik saldo</dt><dd>Ajukan penarikan mulai Rp10.000.</dd></div>
+          <div><dt>Poster QRIS</dt><dd>Jadikan QR kamu poster yang enak dibagikan.</dd></div>
+          <div><dt>Poster testimoni</dt><dd>Pasang screenshot testi, pilih desain, simpan jadi JPG.</dd></div>
+          <div><dt>API key</dt><dd>Buat QRIS dari bot atau website kamu sendiri.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="cara" class="cara wrap">
+    <h2>Cara pakai</h2>
+    <ol>
+      <li><h3>Unduh APK-nya</h3><p>Tekan tombol unduh, lalu unduh file dari halaman MediaFire.</p></li>
+      <li><h3>Pasang di HP</h3><p>Buka file APK. Kalau Android minta izin pasang dari sumber ini, izinkan, lalu lanjutkan pemasangan.</p></li>
+      <li><h3>Daftar akun</h3><p>Isi nama, email, nomor HP, dan password minimal 8 karakter.</p></li>
+      <li><h3>Buat QRIS pertama</h3><p>Ketik nominal, tekan Buat QRIS, dan minta pembeli scan pakai e-wallet atau m-banking.</p></li>
+    </ol>
+  </section>
+
+  <section id="faq" class="faq wrap">
+    <h2>Yang sering ditanyakan</h2>
+    <div>
+      <details><summary>Pembeli harus punya RAPAY juga?</summary><p>Tidak. Pembeli cukup scan QRIS pakai e-wallet atau m-banking.</p></details>
+      <details><summary>Berapa minimal tarik saldo?</summary><p>Rp10.000.</p></details>
+      <details><summary>Ada biaya admin?</summary><p>Lihat di layar Buat QRIS. Setelah nominal diisi, muncul jumlah yang kamu terima.</p></details>
+      <details><summary>QR-nya bisa kedaluwarsa?</summary><p>Bisa. Masa berlakunya tertulis saat kamu membuat QRIS. Kalau sudah lewat, buat QR baru.</p></details>
+      <details><summary>Bayaran belum masuk, gimana?</summary><p>Cek statusnya di Riwayat. Kalau pembeli sudah bayar tapi status belum berubah, hubungi kami dengan bukti bayarnya.</p></details>
+    </div>
+  </section>
+
+  <section id="kontak" class="kontak">
+    <div class="wrap">
+      <h2>Ada kendala atau mau tanya?</h2>
+      <div class="aksi">
+        <a class="btn-putih" href="https://wa.me/6285872080250" target="_blank" rel="noopener noreferrer">Chat WhatsApp</a>
+        <a class="btn-garis" href="https://whatsapp.com/channel/0029VbEmZle5EjxqNPGwEw0f" target="_blank" rel="noopener noreferrer">Ikuti saluran RAPAY</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">created by © rapay.endzzhost.my.id</footer>
+</body>
+</html>
